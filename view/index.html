@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>LembreMED - Carregando...</title>
+    <script>
+        const logged = localStorage.getItem('lembremed_logged');
+        const user = JSON.parse(localStorage.getItem('lembremed_user'));
+
+        if (logged !== 'true' || !user) {
+            window.location.href = 'pages/login.html';
+        } else {
+            if (user.role === 'paciente') {
+                window.location.href = 'pages/paciente-view.html';
+            } else {
+                window.location.href = 'pages/inicio.html';
+            }
+        }
+    </script>
+</head>
+<body>
+    <script src="js/db.js"></script>
+    <script src="js/DataService.js"></script>
+    <script src="js/controller.js"></script>
+</body>
+</html>

@@ -2,25 +2,14 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>LembreMED - Carregando...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=./view/index.html">
+    <title>LembreMED</title>
     <script>
-        const logged = localStorage.getItem('lembremed_logged');
-        const user = JSON.parse(localStorage.getItem('lembremed_user'));
-
-        if (logged !== 'true' || !user) {
-            window.location.href = 'pages/login.html';
-        } else {
-            if (user.role === 'paciente') {
-                window.location.href = 'pages/paciente-view.html';
-            } else {
-                window.location.href = 'pages/inicio.html';
-            }
-        }
+        window.location.replace('./view/index.html');
     </script>
 </head>
 <body>
-    <script src="js/db.js"></script>
-    <script src="js/DataService.js"></script>
-    <script src="js/controller.js"></script>
+    <p>Abrindo o LembreMED… <a href="./view/index.html">Continuar</a></p>
 </body>
 </html>
