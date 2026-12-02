@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fdfdfb">
+    <title>Biblioteca de componentes - LembreMED</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <main class="component-catalog">
+        <header class="catalog-header">
+            <a class="sidebar-logo" href="inicio.html" aria-label="Voltar ao início do LembreMED">
+                <span class="sidebar-logo-icon" aria-hidden="true">+</span>
+                <span>LembreMED</span>
+            </a>
+            <h1 style="margin-top: 2rem;">Biblioteca de componentes</h1>
+            <p class="subtitle">Componentes reutilizáveis, estados e estilos da interface.</p>
+            <p class="catalog-note">Paleta: verde de saúde, branco quente e azul-ardósia. Tipografia: Poppins. Os estados de foco podem ser vistos navegando com Tab.</p>
+        </header>
+
+        <section class="catalog-section" aria-labelledby="buttons-title">
+            <h2 id="buttons-title">1. Botões</h2>
+            <div class="catalog-row">
+                <button type="button" class="btn btn-primary">Salvar medicamento</button>
+                <button type="button" class="btn btn-outline">Cancelar</button>
+                <button type="button" class="btn btn-danger">Excluir</button>
+                <button type="button" class="btn btn-primary" disabled>Indisponível</button>
+            </div>
+            <p class="catalog-note">Variantes: primário, secundário, destrutivo e desabilitado.</p>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="fields-title">
+            <h2 id="fields-title">2. Campos de formulário</h2>
+            <div class="catalog-grid">
+                <div class="catalog-field">
+                    <div class="form-group">
+                        <label for="field-default">Nome do medicamento</label>
+                        <input class="form-control" id="field-default" value="Paracetamol">
+                        <span class="field-hint">Exemplo: nome conforme a embalagem.</span>
+                    </div>
+                </div>
+                <div class="catalog-field">
+                    <div class="form-group">
+                        <label for="field-error">Dose</label>
+                        <input class="form-control is-invalid" id="field-error" value="" aria-invalid="true" aria-describedby="dose-error">
+                        <span class="field-error" id="dose-error">Informe a dose do medicamento.</span>
+                    </div>
+                </div>
+                <div class="catalog-field">
+                    <div class="form-group">
+                        <label for="field-disabled">Paciente</label>
+                        <input class="form-control" id="field-disabled" value="Selecione um paciente" disabled>
+                        <span class="field-hint">Estado desabilitado enquanto os dados carregam.</span>
+                    </div>
+                </div>
+            </div>
+            <p class="catalog-note">Variantes: padrão, erro com mensagem associada e desabilitado.</p>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="nav-title">
+            <h2 id="nav-title">3. Navegação</h2>
+            <nav class="catalog-nav" aria-label="Exemplo de navegação principal">
+                <a href="inicio.html" class="sidebar-item"><span aria-hidden="true">⌂</span> Início</a>
+                <a href="medicamentos.html" class="sidebar-item" aria-current="page"><span aria-hidden="true">✚</span> Medicamentos</a>
+                <a href="pacientes.html" class="sidebar-item"><span aria-hidden="true">♡</span> Pacientes</a>
+                <span class="sidebar-item" aria-disabled="true"><span aria-hidden="true">◷</span> Em breve</span>
+            </nav>
+            <p class="catalog-note">Variantes: padrão, página atual e item indisponível. Os links levam às telas existentes.</p>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="cards-title">
+            <h2 id="cards-title">4. Cartões</h2>
+            <div class="catalog-grid">
+                <article class="ui-card">
+                    <strong>Próxima dose</strong>
+                    <p>Paracetamol · 1 comprimido</p>
+                    <span class="status-pill success">08:00</span>
+                </article>
+                <article class="ui-card ui-card--info">
+                    <strong>Rotina em dia</strong>
+                    <p>As doses confirmadas aparecem no histórico.</p>
+                </article>
+                <article class="ui-card ui-card--warning">
+                    <strong>Atenção ao horário</strong>
+                    <p>Revise a próxima dose cadastrada.</p>
+                </article>
+                <article class="ui-card ui-card--disabled" aria-disabled="true">
+                    <strong>Sem dados</strong>
+                    <p>Este cartão está indisponível.</p>
+                </article>
+            </div>
+            <p class="catalog-note">Variantes: padrão, informativo, atenção e indisponível.</p>
+        </section>
+
+        <section class="catalog-section" aria-labelledby="alerts-title">
+            <h2 id="alerts-title">5. Alertas e feedback</h2>
+            <div class="catalog-stack">
+                <div class="ui-alert ui-alert--success" role="status"><span aria-hidden="true">✓</span><div><strong>Dose confirmada</strong>O registro foi adicionado ao histórico.</div></div>
+                <div class="ui-alert ui-alert--info" role="status"><span aria-hidden="true">ⓘ</span><div><strong>Lembrete</strong>Há uma dose programada para este horário.</div></div>
+                <div class="ui-alert ui-alert--warning" role="status"><span aria-hidden="true">!</span><div><strong>Confira os dados</strong>Verifique o horário antes de salvar.</div></div>
+                <div class="ui-alert ui-alert--error" role="alert"><span aria-hidden="true">×</span><div><strong>Não foi possível salvar</strong>Revise os campos destacados e tente novamente.</div></div>
+            </div>
+            <p class="catalog-note">Variantes: sucesso, informação, atenção e erro. O conteúdo textual acompanha a cor para não depender apenas dela.</p>
+        </section>
+
+        <footer class="catalog-section">
+            <a class="btn btn-primary" href="inicio.html">Voltar ao aplicativo</a>
+        </footer>
+    </main>
+</body>
+</html>

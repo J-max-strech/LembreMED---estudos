@@ -1,0 +1,138 @@
+/* Biblioteca de componentes LembreMED. Baseada nos tokens de style.css. */
+
+/* 1. Botões: primário, secundário, destrutivo e desabilitado. */
+.btn-danger {
+    background: #dc2626;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+.btn:focus-visible,
+.sidebar-item:focus-visible,
+.form-control:focus-visible {
+    outline: 3px solid #0f766e;
+    outline-offset: 3px;
+}
+
+/* 2. Campos: padrão, erro e desabilitado. */
+.form-control.is-invalid,
+.form-control[aria-invalid="true"] {
+    border-color: #b91c1c;
+    background: #fffafa;
+}
+
+.form-control.is-invalid:focus,
+.form-control[aria-invalid="true"]:focus {
+    box-shadow: 0 0 0 4px rgba(185, 28, 28, 0.12);
+}
+
+.form-control:disabled {
+    color: #64748b;
+    background: #e2e8f0;
+    cursor: not-allowed;
+}
+
+.field-hint {
+    display: block;
+    margin-top: 0.4rem;
+    color: #475569;
+    font-size: 0.875rem;
+}
+
+.field-error {
+    display: block;
+    margin-top: 0.4rem;
+    color: #991b1b;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+/* 3. Navegação: itens padrão, ativo e desabilitado. */
+.sidebar-item[aria-current="page"] {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+.sidebar-item[aria-disabled="true"] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* 4. Cartões: padrão, informativo e de atenção. */
+.ui-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-xl);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.ui-card--info {
+    border-left: 4px solid #0284c7;
+}
+
+.ui-card--warning {
+    border-left: 4px solid #b45309;
+}
+
+.ui-card--disabled {
+    opacity: 0.58;
+    background: #f1f5f9;
+}
+
+/* 5. Alertas: sucesso, informação, atenção e erro. */
+.ui-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem 1.125rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-lg);
+    font-size: 0.95rem;
+}
+
+.ui-alert strong { display: block; margin-bottom: 0.15rem; }
+.ui-alert--success { color: #065f46; background: #ecfdf5; border-color: #a7f3d0; }
+.ui-alert--info { color: #075985; background: #f0f9ff; border-color: #bae6fd; }
+.ui-alert--warning { color: #78350f; background: #fffbeb; border-color: #fcd34d; }
+.ui-alert--error { color: #991b1b; background: #fef2f2; border-color: #fecaca; }
+
+/* Página de catálogo dos componentes. */
+.component-catalog {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+}
+
+.catalog-header { margin-bottom: 2rem; }
+.catalog-header h1 { font-size: clamp(2rem, 5vw, 2.75rem); }
+.catalog-section { margin-top: 2rem; }
+.catalog-section h2 { margin-bottom: 1rem; font-size: 1.35rem; }
+.catalog-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+.catalog-stack { display: grid; gap: 0.75rem; }
+.catalog-field { max-width: 420px; }
+.catalog-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; }
+.catalog-nav .sidebar-item { border: 1px solid var(--border); }
+.catalog-nav .sidebar-item:hover { transform: none; }
+.catalog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.catalog-note { color: #475569; font-size: 0.9rem; margin-top: 0.75rem; }
+
+@media (max-width: 600px) {
+    .component-catalog { padding: 1.25rem 1rem 3rem; }
+    .component-catalog .btn { width: 100%; }
+    .catalog-row { align-items: stretch; }
+}
